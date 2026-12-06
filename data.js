@@ -95,6 +95,35 @@ window.portfolio = {
       ]
     },
     {
+      id: 'jpo-visiteurs',
+      name: { fr: 'Gestion Visiteurs JPO', en: 'Open Day Visitor Manager' },
+      context: 'academique',
+      state: 'done',
+      year: '2026',
+      github: '',
+      tech: ['React', 'TypeScript', 'Python', 'Flask', 'MongoDB'],
+      description: {
+        fr: 'Application de gestion des visiteurs des journées portes ouvertes de l’IUT, réalisée en équipe : inscription des lycéens et tableau de bord des gestionnaires.',
+        en: 'Visitor management app for the university open days, built as a team: student sign-up and a dashboard for staff.'
+      },
+      features: [
+        [{ fr: 'Inscription en étapes', en: 'Step-by-step sign-up' }, { fr: 'Formulaire guidé selon le bac et les spécialités, avec consentement RGPD obligatoire.', en: 'Guided form based on the student background, with mandatory GDPR consent.' }],
+        [{ fr: 'Statistiques', en: 'Statistics' }, { fr: 'Répartition par département, type de bac et jour, note moyenne des avis.', en: 'Breakdown by department, background and day, average feedback rating.' }],
+        [{ fr: 'Gestion des visiteurs', en: 'Visitor management' }, { fr: 'Recherche, filtres, modification et export CSV des inscrits.', en: 'Search, filters, editing and CSV export of registrants.' }],
+        [{ fr: 'Avis des visiteurs', en: 'Visitor feedback' }, { fr: 'Note et commentaire recueillis juste après l’inscription.', en: 'Rating and comment collected right after sign-up.' }]
+      ],
+      challenges: [
+        [{ fr: 'API REST sécurisée', en: 'Secured REST API' }, { fr: 'Backend Flask découpé par fonctionnalité, authentification par jeton JWT et documentation Swagger.', en: 'Feature-based Flask backend, JWT authentication and Swagger documentation.' }],
+        [{ fr: 'Données personnelles', en: 'Personal data' }, { fr: 'Consentement explicite et données limitées au besoin de la JPO.', en: 'Explicit consent and data limited to what the open day needs.' }]
+      ],
+      images: [
+        ['jpo-formulaire', { fr: 'Formulaire d’inscription', en: 'Sign-up form' }],
+        ['jpo-stats', { fr: 'Statistiques', en: 'Statistics' }],
+        ['jpo-visiteurs', { fr: 'Liste des visiteurs', en: 'Visitor list' }],
+        ['jpo-avis', { fr: 'Avis', en: 'Feedback' }]
+      ]
+    },
+    {
       id: 'heist',
       name: 'HEIST',
       context: 'academique',
@@ -131,6 +160,64 @@ window.portfolio = {
       ]
     },
     {
+      id: 'quizzard',
+      name: 'Quizzard',
+      context: 'academique',
+      state: 'in-progress',
+      year: '2026',
+      github: 'https://github.com/DUT-Info-Montreuil/SAE_S5_2026_Quizzard_Back',
+      tech: ['Java', 'Spring Boot', 'React', 'TypeScript', 'PostgreSQL', 'WebSocket'],
+      description: {
+        fr: 'Outil de quiz en direct pour les enseignants de l’IUT, réalisé en équipe : le cours PDF devient un support interactif, les étudiants répondent depuis leur téléphone.',
+        en: 'Live quiz tool for university teachers, built as a team: the PDF course becomes interactive and students answer from their phone.'
+      },
+      features: [
+        [{ fr: 'Cours interactif', en: 'Interactive course' }, { fr: 'Import du cours en PDF et insertion de pages de quiz entre les diapositives.', en: 'PDF course import and quiz pages inserted between slides.' }],
+        [{ fr: 'Séance en direct', en: 'Live session' }, { fr: 'Lancement par QR code, minuteur et réponses affichées en temps réel.', en: 'QR code launch, timer and answers shown in real time.' }],
+        [{ fr: 'Côté étudiant', en: 'Student side' }, { fr: 'Rejoindre sans compte depuis le téléphone, compte de l’IUT pour un quiz noté.', en: 'Join from a phone without an account, university account for graded quizzes.' }],
+        [{ fr: 'Classements', en: 'Rankings' }, { fr: 'Classement mis à jour à la clôture de chaque question.', en: 'Leaderboard updated when each question closes.' }]
+      ],
+      challenges: [
+        [{ fr: 'Temps réel', en: 'Real time' }, { fr: 'Canal WebSocket (STOMP) entre l’enseignant et les étudiants, réponses visibles en moins d’une seconde.', en: 'WebSocket (STOMP) channel between teacher and students, answers visible in under a second.' }],
+        [{ fr: 'Architecture & qualité', en: 'Architecture & quality' }, { fr: 'API Spring Boot par fonctionnalité, migrations Flyway, tests d’intégration avec Testcontainers.', en: 'Feature-based Spring Boot API, Flyway migrations, integration tests with Testcontainers.' }],
+        [{ fr: 'Authentification LDAP', en: 'LDAP authentication' }, { fr: 'Connexion par l’annuaire de l’IUT pour les quiz notés.', en: 'University directory sign-in for graded quizzes.' }]
+      ],
+      images: [
+        ['quizzard-editeur', { fr: 'Éditeur de cours', en: 'Course editor' }],
+        ['quizzard-seance', { fr: 'Lancement par QR code', en: 'QR code launch' }],
+        ['quizzard-direct', { fr: 'Question en direct', en: 'Live question' }],
+        ['quizzard-mobile', { fr: 'Vue étudiant', en: 'Student view' }]
+      ]
+    },
+    {
+      id: 'climat-fitness',
+      name: 'Climat Fitness',
+      context: 'academique',
+      state: 'in-progress',
+      year: '2026',
+      github: '',
+      tech: ['TypeScript', 'React Native', 'Expo', 'Node.js', 'SQL'],
+      description: {
+        fr: 'Application mobile d’une salle de sport éco-responsable où les machines produisent de l’énergie, réalisée en équipe : vitrine, préinscription, espace adhérent et administration.',
+        en: 'Mobile app for an eco-friendly gym whose machines produce energy, built as a team: showcase, pre-registration, member area and administration.'
+      },
+      features: [
+        [{ fr: 'Découverte du club', en: 'Club discovery' }, { fr: 'Onglets accessibles sans compte : activités, coachs, horaires et valeurs du club.', en: 'Tabs available without an account: activities, coaches, schedule and club values.' }],
+        [{ fr: 'Préinscription & inscription', en: 'Pre-registration & sign-up' }, { fr: 'Parcours guidés avec validation des formulaires et choix de formule.', en: 'Guided flows with form validation and plan selection.' }],
+        [{ fr: 'Espace administration', en: 'Admin area' }, { fr: 'Abonnements à valider, gel d’abonnement, planning des séances.', en: 'Subscriptions to approve, membership freeze, session planning.' }],
+        [{ fr: 'Contrôle d’accès', en: 'Access control' }, { fr: 'Scan du QR code de l’adhérent à l’entrée de la salle.', en: 'Member QR code scan at the gym entrance.' }]
+      ],
+      challenges: [
+        [{ fr: 'Une base, deux cibles', en: 'One codebase, two targets' }, { fr: 'React Native avec Expo : la même application tourne sur téléphone et dans le navigateur.', en: 'React Native with Expo: the same app runs on phones and in the browser.' }],
+        [{ fr: 'Front découplé du serveur', en: 'Frontend decoupled from server' }, { fr: 'Données simulées en mémoire tant que l’API Node.js n’est pas branchée.', en: 'In-memory mocked data until the Node.js API is plugged in.' }]
+      ],
+      images: [
+        ['climat-accueil', { fr: 'Accueil, activités, horaires', en: 'Home, activities, schedule' }],
+        ['climat-club', { fr: 'Le club et connexion', en: 'Club and sign-in' }],
+        ['climat-admin', { fr: 'Administration', en: 'Administration' }]
+      ]
+    },
+    {
       id: 'app-bourse',
       name: { fr: 'Suivi Bourse', en: 'Stock Tracker' },
       context: 'personnel',
@@ -158,6 +245,63 @@ window.portfolio = {
         ['bourse-actifs', { fr: 'Actifs suivis', en: 'Tracked assets' }],
         ['bourse-actif', { fr: 'Fiche d’un actif', en: 'Asset detail' }],
         ['bourse-mouvements', { fr: 'Mouvements', en: 'Transactions' }]
+      ]
+    },
+    {
+      id: 'recherche-alternance',
+      name: { fr: 'Recherche Alternance & Stages', en: 'Internship & Work-Study Finder' },
+      context: 'personnel',
+      state: 'in-progress',
+      year: '2026',
+      github: '',
+      tech: ['Python', 'Flask', 'JavaScript', 'SQLite', 'pytest'],
+      description: {
+        fr: 'Application Windows qui cherche des offres d’alternance et de stage sur plusieurs sites, les classe selon le CV et prépare les candidatures.',
+        en: 'Windows app that searches internship and work-study offers across several sites, ranks them against the CV and prepares applications.'
+      },
+      features: [
+        [{ fr: 'Recherche multi-sites', en: 'Multi-site search' }, { fr: 'Interrogation de plusieurs sources en une fois, doublons supprimés, offres notées selon le CV.', en: 'Several sources queried at once, duplicates removed, offers scored against the CV.' }],
+        [{ fr: 'Candidatures en lot', en: 'Batch applications' }, { fr: 'CV adapté et lettre de motivation en PDF et Word lisibles par les logiciels de tri (ATS).', en: 'Tailored CV and cover letter in PDF and Word, readable by applicant tracking systems.' }],
+        [{ fr: 'Suivi des candidatures', en: 'Application tracking' }, { fr: 'Statuts, relances, entretiens et bilan chiffré.', en: 'Statuses, follow-ups, interviews and a numeric summary.' }],
+        [{ fr: 'Export Excel', en: 'Excel export' }, { fr: 'Tableau de toutes les offres avec liens, score et dossier de candidature.', en: 'Spreadsheet of all offers with links, score and application folder.' }]
+      ],
+      challenges: [
+        [{ fr: 'Qualité & CI', en: 'Quality & CI' }, { fr: 'Plus de 50 fichiers de tests pytest, intégration continue GitHub Actions et build de l’exécutable.', en: '50+ pytest test files, GitHub Actions CI and executable build.' }],
+        [{ fr: 'Application de bureau', en: 'Desktop app' }, { fr: 'Serveur Flask local affiché dans une fenêtre native, sans rien installer.', en: 'Local Flask server shown in a native window, nothing to install.' }]
+      ],
+      images: [
+        ['alternance-recherche', { fr: 'Recherche', en: 'Search' }],
+        ['alternance-offres', { fr: 'Mes offres', en: 'My offers' }],
+        ['alternance-bilan', { fr: 'Bilan', en: 'Summary' }],
+        ['alternance-cv', { fr: 'Mes CV', en: 'My CVs' }]
+      ]
+    },
+    {
+      id: 'tri-photos',
+      name: 'Tri Photos',
+      context: 'personnel',
+      state: 'done',
+      year: '2026',
+      github: '',
+      tech: ['Python', 'Pillow', 'HTML', 'JavaScript'],
+      description: {
+        fr: 'Outil hors ligne qui range automatiquement photos et vidéos par année et par sujet, à partir des dates de prise de vue.',
+        en: 'Offline tool that automatically sorts photos and videos by year and subject, based on when they were taken.'
+      },
+      features: [
+        [{ fr: 'Analyse des dates', en: 'Date analysis' }, { fr: 'Lecture des données EXIF, regroupement en séances de prise de vue.', en: 'Reads EXIF data and groups pictures into shooting sessions.' }],
+        [{ fr: 'Nommage des sujets', en: 'Subject naming' }, { fr: 'Miniatures par séance, le même nom réunit plusieurs séances d’une année.', en: 'Thumbnails per session, the same name merges sessions of a year.' }],
+        [{ fr: 'Rangement réversible', en: 'Reversible sorting' }, { fr: 'Aperçu avant copie et annulation complète du rangement.', en: 'Preview before copying and full undo.' }],
+        [{ fr: '100 % hors ligne', en: 'Fully offline' }, { fr: 'Aucune photo ne quitte l’ordinateur ; exécutable Windows sans installation.', en: 'No photo leaves the computer; Windows executable, no install.' }]
+      ],
+      challenges: [
+        [{ fr: 'Interface locale sécurisée', en: 'Secure local UI' }, { fr: 'Serveur HTTP local protégé par un jeton secret, le navigateur ne sert que d’écran.', en: 'Local HTTP server protected by a secret token; the browser is only a screen.' }],
+        [{ fr: 'Build automatisé', en: 'Automated build' }, { fr: 'Exécutable Windows généré par GitHub Actions.', en: 'Windows executable built by GitHub Actions.' }]
+      ],
+      images: [
+        ['triphotos-analyse', { fr: 'Analyse', en: 'Analysis' }],
+        ['triphotos-sujets', { fr: 'Nommage des sujets', en: 'Subject naming' }],
+        ['triphotos-range', { fr: 'Rangement terminé', en: 'Sorting done' }]
       ]
     }
   ]

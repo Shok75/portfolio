@@ -64,12 +64,12 @@ window.I18N = {
       technologies: 'Technologies', type: 'Type', year: 'Year', status: 'Status', foot: '// Build better worlds',
       tabOverview: 'Overview', tabTechnical: 'Technical', tabGallery: 'Gallery', onField: 'IN THE FIELD',
       techChoices: 'TECHNICAL CHOICES & CHALLENGES', capturesTitle: 'PROJECT SCREENSHOTS', footer: 'FROM CODE TO SHIPPING' },
-    toastStart: 'Four missions available in the project log.',
+    toastStart: 'Nine missions available in the project log.',
     phoneApps: { profil: 'Profile', projets: 'Projects', competences: 'Skills', parcours: 'Journey', galerie: 'Gallery', contact: 'Contact' },
     phoneViews: { myProjects: 'My projects', myProfile: 'My profile', profileLine: 'Computer Science undergraduate<br>Application Development<br>France',
       internship: 'Internship of 4+ months from March', fullProfile: 'View full profile →', techs: 'Technologies',
       myJourney: 'My journey', journeyLine: 'Computer Science (BUT)<br>2024 — 2027', discoverJourney: 'Explore the journey →',
-      journeySteps: [['2024 — 2027', 'Computer Science (BUT)', '3rd year · Application Development'], ['ACADEMIC PROJECTS', 'Demon Realm · AssoManager · HEIST', 'From a Java game to real-time web apps'], ['NEXT STEP', 'Internship of 4+ months', 'Starting in March']],
+      journeySteps: [['2024 — 2027', 'Computer Science (BUT)', '3rd year · Application Development'], ['ACADEMIC PROJECTS', 'AssoManager · HEIST · Quizzard', 'From a Java game to real-time and mobile apps'], ['NEXT STEP', 'Internship of 4+ months', 'Starting in March']],
       gallery: 'Gallery', contact: 'Contact', screens: 'Screenshots →' }
   },
   fr: {
@@ -136,12 +136,12 @@ window.I18N = {
       technologies: 'Technologies', type: 'Type', year: 'Année', status: 'Statut', foot: '// Build better worlds',
       tabOverview: 'Aperçu', tabTechnical: 'Technique', tabGallery: 'Galerie', onField: 'SUR LE TERRAIN',
       techChoices: 'CHOIX & DÉFIS TECHNIQUES', capturesTitle: 'CAPTURES DU PROJET', footer: 'DU CODE À LA RÉALISATION' },
-    toastStart: 'Quatre missions disponibles dans le journal des projets.',
+    toastStart: 'Neuf missions disponibles dans le journal des projets.',
     phoneApps: { profil: 'Profil', projets: 'Projets', competences: 'Compétences', parcours: 'Parcours', galerie: 'Galerie', contact: 'Contact' },
     phoneViews: { myProjects: 'Mes projets', myProfile: 'Mon profil', profileLine: 'Étudiant en BUT Informatique<br>Réalisation d’applications<br>France',
       internship: 'Stage de 4 mois ou plus à partir de mars', fullProfile: 'Voir le profil complet →', techs: 'Technologies',
       myJourney: 'Mon parcours', journeyLine: 'BUT Informatique<br>2024 — 2027', discoverJourney: 'Découvrir le parcours →',
-      journeySteps: [['2024 — 2027', 'BUT Informatique', '3ᵉ année · Réalisation d’applications'], ['PROJETS ACADÉMIQUES', 'Demon Realm · AssoManager · HEIST', 'Du jeu Java aux applis web temps réel'], ['PROCHAINE ÉTAPE', 'Stage de 4 mois ou plus', 'À partir de mars']],
+      journeySteps: [['2024 — 2027', 'BUT Informatique', '3ᵉ année · Réalisation d’applications'], ['PROJETS ACADÉMIQUES', 'AssoManager · HEIST · Quizzard', 'Du jeu Java aux applis temps réel et mobiles'], ['PROCHAINE ÉTAPE', 'Stage de 4 mois ou plus', 'À partir de mars']],
       gallery: 'Galerie', contact: 'Contact', screens: 'Captures →' }
   }
 };
